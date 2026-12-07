@@ -1,0 +1,10 @@
+run_id,question_id,question,mode,mmr,weight,k,status,distinct_file_pages,required_facts_retrieved,required_facts_cited,extra_unsupported_claims,passage_ids,base_ranks,candidate_ids,answer,supporting_phrases
+1,Q_2part_1,,hybrid,false,1.0,4,,,,,,,,,,,
+2,Q_2part_1,,hybrid,true,0.70,4,,,,,,,,,,,
+3,Q_2part_1,,hybrid,true,0.40,4,,,,,,,,,,,
+4,Q_2part_2,,hybrid,false,1.0,4,,,,,,,,,,,
+5,Q_2part_2,,hybrid,true,0.70,4,,,,,,,,,,,
+6,Q_2part_2,,hybrid,true,0.40,4,,,,,,,,,,,
+7,Q3_control,,hybrid,false,1.0,4,,,,,,,,,,,
+8,Q3_control,,hybrid,true,0.70,4,,,,,,,,,,,
+9,Q3_control,,hybrid,true,0.40,4,,,,,,,,,,,
